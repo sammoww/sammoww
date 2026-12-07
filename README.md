@@ -31,4 +31,3 @@ Lately I've been building the plumbing that makes LLM apps production-ready: gro
 ### 📫 Reach me
 
 <!-- Add your links here, e.g. [LinkedIn](https://www.linkedin.com/in/your-handle) · [Email](mailto:you@example.com) -->
-Open to backend and AI engineering roles. Reach out via LinkedIn (link coming soon).
