@@ -26,8 +26,4 @@ Lately I've been building the plumbing that makes LLM apps production-ready: gro
 | **[purchase_management_system](https://github.com/sammoww/purchase_management_system)** | Inventory and purchase tracking API with pagination, JPA Specifications search and DTO mapping. | Java · Spring Boot · JPA |
 | **[basic_rag](https://github.com/sammoww/basic_rag)** | RAG chatbot over your own documents, with a strict "answer only from context" mode and provider fallback. | LangChain · FAISS · Streamlit |
 
----
-
-### 📫 Reach me
-
-<!-- Add your links here, e.g. [LinkedIn](https://www.linkedin.com/in/your-handle) · [Email](mailto:you@example.com) -->
+<!-- Contact: add your links here, e.g. [LinkedIn](https://www.linkedin.com/in/your-handle) · [Email](mailto:you@example.com) -->
